@@ -28,7 +28,7 @@ python-dotenv==1.0.1
 structlog==24.4.0
 
 # Report generation
-jinja2==3.1.5
+jinja2==3.1.6
 
 # HTTP client (for internal service calls)
 httpx==0.28.1
